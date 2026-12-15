@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:47:25+00:00",
+  "generatedAt": "2026-12-15T22:47:32+00:00",
   "source": "Yahoo Finance chart API",
   "indicator": {
     "kd": "Slow stochastic: 9-day RSV, 3-day K SMA, 3-day D SMA",
@@ -22,20 +22,6 @@
       "currency": "USD",
       "exchange": "NasdaqGS",
       "rows": [
-        {
-          "date": "2026-08-07",
-          "open": 903.6,
-          "high": 904.8,
-          "low": 847.02,
-          "close": 877.57,
-          "volume": 34568500,
-          "k": 70.9887,
-          "d": 63.0867,
-          "kChange": 5.2876,
-          "dChange": 10.2123,
-          "volumeMA5": 37031720.0,
-          "volumeChangePct": -6.6516
-        },
         {
           "date": "2026-08-10",
           "open": 863.67,
@@ -1260,27 +1246,41 @@
           "high": 764.42,
           "low": 719.56,
           "close": 756.75,
-          "volume": 43327400,
+          "volume": 43519000,
           "k": 69.3031,
           "d": 63.4844,
           "kChange": 10.7035,
           "dChange": 2.2209,
-          "volumeMA5": 39350960.0,
-          "volumeChangePct": 10.1051
+          "volumeMA5": 39389280.0,
+          "volumeChangePct": 10.4844
         },
         {
           "date": "2026-12-14",
-          "open": 765.3,
+          "open": 765.26,
           "high": 806.34,
-          "low": 738.38,
+          "low": 738.27,
           "close": 739.65,
-          "volume": 41558392,
+          "volume": 42058300,
           "k": 61.8294,
           "d": 63.244,
           "kChange": -7.4737,
           "dChange": -0.2404,
-          "volumeMA5": 41460578.4,
-          "volumeChangePct": 0.2359
+          "volumeMA5": 41598880.0,
+          "volumeChangePct": 1.1044
+        },
+        {
+          "date": "2026-12-15",
+          "open": 757.55,
+          "high": 776.59,
+          "low": 742.01,
+          "close": 743.26,
+          "volume": 41745697,
+          "k": 66.2063,
+          "d": 65.7796,
+          "kChange": 4.3769,
+          "dChange": 2.5356,
+          "volumeMA5": 44882919.4,
+          "volumeChangePct": -6.9898
         }
       ]
     },
@@ -1290,20 +1290,6 @@
       "currency": "USD",
       "exchange": "NasdaqGS",
       "rows": [
-        {
-          "date": "2026-08-07",
-          "open": 356.72,
-          "high": 358.9,
-          "low": 353.78,
-          "close": 354.3,
-          "volume": 19859900,
-          "k": 57.4604,
-          "d": 72.0336,
-          "kChange": -15.2976,
-          "dChange": -12.4989,
-          "volumeMA5": 33279500.0,
-          "volumeChangePct": -40.3239
-        },
         {
           "date": "2026-08-10",
           "open": 355.18,
@@ -2528,27 +2514,41 @@
           "high": 269.72,
           "low": 262.07,
           "close": 268.85,
-          "volume": 44794600,
+          "volume": 44905100,
           "k": 20.402,
           "d": 35.6776,
           "kChange": -12.9679,
           "dChange": -13.0253,
-          "volumeMA5": 33907000.0,
-          "volumeChangePct": 32.1102
+          "volumeMA5": 33929100.0,
+          "volumeChangePct": 32.3498
         },
         {
           "date": "2026-12-14",
-          "open": 269.85,
-          "high": 275.25,
+          "open": 270.0,
+          "high": 275.28,
           "low": 266.57,
           "close": 266.59,
-          "volume": 32037488,
+          "volume": 33529600,
           "k": 11.2052,
           "d": 21.659,
           "kChange": -9.1969,
           "dChange": -14.0186,
-          "volumeMA5": 35191137.6,
-          "volumeChangePct": -8.9615
+          "volumeMA5": 35511660.0,
+          "volumeChangePct": -5.5814
+        },
+        {
+          "date": "2026-12-15",
+          "open": 268.84,
+          "high": 270.32,
+          "low": 262.23,
+          "close": 262.57,
+          "volume": 29540183,
+          "k": 10.1993,
+          "d": 13.9355,
+          "kChange": -1.0058,
+          "dChange": -7.7235,
+          "volumeMA5": 34870636.6,
+          "volumeChangePct": -15.2864
         }
       ]
     },
@@ -2558,20 +2558,6 @@
       "currency": "USD",
       "exchange": "NasdaqGS",
       "rows": [
-        {
-          "date": "2026-08-07",
-          "open": 221.54,
-          "high": 224.76,
-          "low": 220.66,
-          "close": 223.96,
-          "volume": 105669400,
-          "k": 91.5276,
-          "d": 88.9608,
-          "kChange": 0.8523,
-          "dChange": 7.4642,
-          "volumeMA5": 128225260.0,
-          "volumeChangePct": -17.5908
-        },
         {
           "date": "2026-08-10",
           "open": 223.4,
@@ -3796,27 +3782,41 @@
           "high": 128.92,
           "low": 123.88,
           "close": 127.53,
-          "volume": 272607300,
+          "volume": 273610100,
           "k": 10.0982,
           "d": 11.3404,
           "kChange": 0.0609,
           "dChange": 0.0938,
-          "volumeMA5": 275673420.0,
-          "volumeChangePct": -1.1122
+          "volumeMA5": 275873980.0,
+          "volumeChangePct": -0.8206
         },
         {
           "date": "2026-12-14",
-          "open": 127.245,
+          "open": 127.31,
           "high": 129.67,
           "low": 123.54,
           "close": 123.62,
-          "volume": 210064434,
+          "volume": 213261600,
           "k": 3.9275,
           "d": 8.021,
           "kChange": -6.1708,
           "dChange": -3.3194,
-          "volumeMA5": 251602826.8,
-          "volumeChangePct": -16.5095
+          "volumeMA5": 252442820.0,
+          "volumeChangePct": -15.5208
+        },
+        {
+          "date": "2026-12-15",
+          "open": 123.15,
+          "high": 123.565,
+          "low": 119.11,
+          "close": 119.22,
+          "volume": 296020776,
+          "k": 3.5699,
+          "d": 5.8652,
+          "kChange": -0.3576,
+          "dChange": -2.1558,
+          "volumeMA5": 265219815.2,
+          "volumeChangePct": 11.6134
         }
       ]
     },
@@ -3826,20 +3826,6 @@
       "currency": "USD",
       "exchange": "NasdaqGS",
       "rows": [
-        {
-          "date": "2026-08-07",
-          "open": 497.94,
-          "high": 498.99,
-          "low": 476.06,
-          "close": 483.36,
-          "volume": 26618800,
-          "k": 54.6149,
-          "d": 56.1174,
-          "kChange": -5.1537,
-          "dChange": 1.1604,
-          "volumeMA5": 34759160.0,
-          "volumeChangePct": -23.4193
-        },
         {
           "date": "2026-08-10",
           "open": 477.09,
@@ -5064,27 +5050,41 @@
           "high": 424.4,
           "low": 402.69,
           "close": 420.28,
-          "volume": 24085700,
+          "volume": 24149600,
           "k": 21.6638,
           "d": 31.0157,
           "kChange": -6.7186,
           "dChange": -9.8118,
-          "volumeMA5": 23407400.0,
-          "volumeChangePct": 2.8978
+          "volumeMA5": 23420180.0,
+          "volumeChangePct": 3.1145
         },
         {
           "date": "2026-12-14",
-          "open": 417.17,
-          "high": 438.95,
+          "open": 417.72,
+          "high": 438.98,
           "low": 407.78,
           "close": 408.5,
-          "volume": 22424111,
+          "volume": 22595600,
           "k": 9.9183,
           "d": 19.9882,
           "kChange": -11.7454,
           "dChange": -11.0276,
-          "volumeMA5": 23474002.2,
-          "volumeChangePct": -4.4726
+          "volumeMA5": 23521080.0,
+          "volumeChangePct": -3.9347
+        },
+        {
+          "date": "2026-12-15",
+          "open": 410.95,
+          "high": 426.25,
+          "low": 403.6879,
+          "close": 415.79,
+          "volume": 23622400,
+          "k": 13.5065,
+          "d": 15.0295,
+          "kChange": 3.5882,
+          "dChange": -4.9586,
+          "volumeMA5": 24289060.0,
+          "volumeChangePct": -2.7447
         }
       ]
     },
@@ -5094,20 +5094,6 @@
       "currency": "USD",
       "exchange": "NYSE",
       "rows": [
-        {
-          "date": "2026-08-07",
-          "open": 424.79,
-          "high": 424.79,
-          "low": 413.1,
-          "close": 420.04,
-          "volume": 9159600,
-          "k": 83.4142,
-          "d": 82.0066,
-          "kChange": -1.3522,
-          "dChange": 3.7685,
-          "volumeMA5": 11836980.0,
-          "volumeChangePct": -22.6188
-        },
         {
           "date": "2026-08-10",
           "open": 420.34,
@@ -6332,27 +6318,41 @@
           "high": 332.07,
           "low": 321.81,
           "close": 330.97,
-          "volume": 13396500,
+          "volume": 13418700,
           "k": 11.5669,
           "d": 17.7134,
           "kChange": -3.9887,
           "dChange": -9.0707,
-          "volumeMA5": 16998420.0,
-          "volumeChangePct": -21.1897
+          "volumeMA5": 17002860.0,
+          "volumeChangePct": -21.0797
         },
         {
           "date": "2026-12-14",
           "open": 330.04,
-          "high": 335.4599,
+          "high": 335.46,
           "low": 322.96,
           "close": 323.2,
-          "volume": 10623057,
+          "volume": 10676800,
           "k": 6.1989,
           "d": 11.1071,
           "kChange": -5.368,
           "dChange": -6.6063,
-          "volumeMA5": 15045251.4,
-          "volumeChangePct": -29.3926
+          "volumeMA5": 15060440.0,
+          "volumeChangePct": -29.107
+        },
+        {
+          "date": "2026-12-15",
+          "open": 321.39,
+          "high": 325.76,
+          "low": 317.3,
+          "close": 317.41,
+          "volume": 11208856,
+          "k": 5.9121,
+          "d": 7.8926,
+          "kChange": -0.2868,
+          "dChange": -3.2145,
+          "volumeMA5": 14611351.2,
+          "volumeChangePct": -23.2867
         }
       ]
     }
